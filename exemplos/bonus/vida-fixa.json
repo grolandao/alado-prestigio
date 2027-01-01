@@ -1,0 +1,8 @@
+// 1 ponto de vida por prestígio, sem o jogador escolher. Precisa do "pontos" do config.json ligado.
+{
+  "ativo": true,
+  "tipo": "pontos_de_atributo",
+  "por_prestigio": 1,
+  "maximo": 10,
+  "atributo": "vida"
+}

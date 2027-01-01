@@ -1,0 +1,9 @@
+// Menos dano em quem tem prestígio. "de": quem bate.
+{
+  "ativo": false,
+  "tipo": "menos_dano_recebido",
+  "por_prestigio": 1,
+  "maximo": 20,
+  "de": ["selvagem"],
+  "vale_para_o_pal": false
+}

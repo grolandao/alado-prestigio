@@ -1,0 +1,9 @@
+// Um kit do alado-kits em cada prestígio, do primeiro ao quinto. "kit" é o nome de um arquivo de AladoKits/kits/.
+{
+  "ativo": true,
+  "tipo": "kit",
+  "nome": "VIP",
+  "kit": "vip",
+  "do_prestigio": 1,
+  "ate_o_prestigio": 5
+}

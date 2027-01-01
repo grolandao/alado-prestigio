@@ -1,0 +1,22 @@
+// Um bônus por arquivo. Copie este com outro nome (sem o _ na frente), mude e digite !prestigiorecarregar.
+// Este arquivo não é lido. Os tipos e as chaves de cada um estão em docs/configuracao.md.
+{
+  "ativo": false,
+  "nome": "",
+
+  // "pontos_de_atributo", "mais_dano", "menos_dano_recebido", "item", "kit" ou "titulo"
+  "tipo": "pontos_de_atributo",
+
+  // Em que prestígios vale. 0 = sem fim
+  "do_prestigio": 1,
+  "ate_o_prestigio": 0,
+
+  // Um número para todos, ou uma lista com um para cada prestígio: [2, 2, 3]. Depois do fim da lista, vale o último
+  "por_prestigio": 2,
+
+  // Até onde a soma deste arquivo chega. 0 = sem limite
+  "maximo": 0,
+
+  // Só do tipo pontos_de_atributo: "livre" = o jogador escolhe; ou "vida", "stamina", "ataque", "trabalho", "peso", "defesa"
+  "atributo": "livre"
+}

@@ -1,0 +1,8 @@
+// Um item a cada prestígio. Se não couber no inventário, espera abrir lugar.
+{
+  "ativo": false,
+  "tipo": "item",
+  "nome": "Esfera Mega",
+  "item": "PalSphere_Mega",
+  "por_prestigio": [5, 10, 15, 20]
+}

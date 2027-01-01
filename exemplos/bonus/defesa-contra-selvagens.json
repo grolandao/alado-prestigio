@@ -1,0 +1,9 @@
+// 2% a menos de dano de Pals selvagens por prestígio, até 20%, no jogador e no Pal que está com ele. Não muda nada entre jogadores.
+{
+  "ativo": true,
+  "tipo": "menos_dano_recebido",
+  "por_prestigio": 2,
+  "maximo": 20,
+  "de": ["selvagem"],
+  "vale_para_o_pal": true
+}

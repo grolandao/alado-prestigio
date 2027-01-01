@@ -1,0 +1,31 @@
+// Os valores do servidor Domínio Alado. Copie por cima do config.json, com o bonus/pontos.json desta pasta.
+{
+  "ativo": true,
+  "fazer": {
+    "ativo": true,
+    "nivel": 80,
+    "volta_ao_nivel": 1,
+    "maximo": 10,
+    "confirmar": { "ativo": true, "tempo": "1min", "digitos": 4 },
+    "nao_pode": { "em_combate": true }
+  },
+  "pontos": {
+    "ativo": true,
+    "atributos": {
+      "vida": { "ativo": true, "vale": 4 },
+      "stamina": { "ativo": true, "vale": 2 },
+      "ataque": { "ativo": true, "vale": 1 },
+      "trabalho": { "ativo": true, "vale": 2 },
+      "peso": { "ativo": false },
+      "defesa": { "ativo": true, "porcento": 2, "maximo": 20 }
+    },
+    // 50 pontos normais + 37 de prestígio valendo 4 = 198
+    "limite_do_jogo": 200,
+    "completar_normais": true
+  },
+  "limites": { "menos_dano_recebido": 40 },
+  // Cada prestígio sobe mais devagar
+  "xp": { "ativo": true, "porcento": [100, 80, 70, 60, 50, 40, 30, 20, 8, 4, 2] },
+  "ranking": { "ativo": true, "quantos": 10 },
+  "avisos": { "ativo": true, "ao_entrar": true, "para_todos": "chat" }
+}

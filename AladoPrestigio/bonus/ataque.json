@@ -1,0 +1,9 @@
+// Mais dano de quem tem prestígio. "em": quem apanha.
+{
+  "ativo": false,
+  "tipo": "mais_dano",
+  "por_prestigio": 1,
+  "maximo": 20,
+  "em": ["selvagem"],
+  "vale_para_o_pal": false
+}

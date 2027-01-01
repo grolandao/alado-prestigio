@@ -1,0 +1,7 @@
+// Pontos para o jogador pôr no atributo que quiser. Ligue também o "pontos" do config.json.
+{
+  "ativo": false,
+  "tipo": "pontos_de_atributo",
+  "por_prestigio": 2,
+  "atributo": "livre"
+}

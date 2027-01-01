@@ -1,0 +1,8 @@
+// O seu site ou bot recebe tudo deste módulo, com todos os campos, num POST com JSON. Copie para AladoAvisos/destinos/, troque a url e o segredo e
+// digite !avisorecarregar.
+{
+  "tipo": "site",
+  "url": "https://meusite.com.br/webhooks/palworld",
+  "eventos": ["prestigio.*"],
+  "segredo": "troque por um texto longo e seu"
+}

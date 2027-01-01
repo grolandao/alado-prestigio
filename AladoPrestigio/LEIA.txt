@@ -1,0 +1,21 @@
+AladoPrestigio 1.0.0: o jogador volta ao nível 1 em troca de bônus que ficam para sempre
+
+1. Precisa do alado-ue4ss e do alado-core. O alado-comandos é preciso para os comandos do chat.
+2. Copie a pasta AladoPrestigio para Pal/Binaries/Linux/ue4ss/Mods/
+3. Ponha "AladoPrestigio" na lista de Mods/AladoCore/modulos.json
+4. Ligue o servidor. No log aparece: [alado] prestigio: nenhuma parte ligada
+
+Nada muda no jogo até você ligar:
+config.json     "fazer": quando pode, quanto custa. "pontos", "xp", "ranking", "avisos": cada um com o seu "ativo"
+bonus/          o que cada prestígio dá, um arquivo por bônus. Para criar outro, copie o _modelo.json
+dados/          o módulo cria: os prestígios de todos. GUARDE numa atualização e junto do backup do mundo
+
+Mudou um arquivo? Digite !prestigiorecarregar no jogo, sem reiniciar.
+Bônus de dano é a exceção: se nenhum estava ligado quando o servidor subiu, reinicie uma vez.
+
+Jogador:  !prestigio   !prestigio subir   !prestigio <atributo> <quantos>   !meuspontos <atributo> <quantos>   !prestigioranking
+Admin:    !prestigioadmin ver|dar|tirar|definir|desfazer|refazer <jogador> [quantos]   !prestigiorecarregar
+
+Opcionais: alado-progresso (XP por prestígio), alado-pvp (não em combate), alado-zonas (onde pode), alado-kits e alado-identidade (bônus de kit e título)
+
+Guia: https://github.com/grolandao/alado-prestigio

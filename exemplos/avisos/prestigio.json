@@ -1,0 +1,9 @@
+// Anuncia cada prestígio. Copie para AladoAvisos/destinos/, cole a url do webhook do canal e digite !avisorecarregar
+{
+  "tipo": "discord",
+  "url": "https://discord.com/api/webhooks/COLE/AQUI",
+  "eventos": ["prestigio.feito"],
+  "textos": {
+    "prestigio.feito": { "titulo": "{texto}", "cor": "amarelo" }
+  }
+}

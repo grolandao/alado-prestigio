@@ -1,0 +1,18 @@
+// Um canal da equipe com o que foi dado, tirado e desfeito. Copie para AladoAvisos/destinos/, cole a url do webhook desse canal e digite !avisorecarregar
+{
+  "tipo": "discord",
+  "url": "https://discord.com/api/webhooks/COLE/AQUI",
+  "eventos": ["prestigio.corrigido", "prestigio.desfeito", "prestigio.voltou"],
+  "textos": {
+    "prestigio.corrigido": {
+      "titulo": "{texto}",
+      "cor": "laranja",
+      "campos": [
+        { "nome": "Antes", "valor": "{antes}", "lado": true },
+        { "nome": "Agora", "valor": "{prestigio}", "lado": true }
+      ]
+    },
+    "prestigio.desfeito": { "titulo": "{texto}", "cor": "laranja" },
+    "prestigio.voltou": { "titulo": "{texto}", "cor": "azul" }
+  }
+}

@@ -1,0 +1,7 @@
+// 37 pontos no décimo prestígio, para o jogador distribuir
+{
+  "ativo": true,
+  "tipo": "pontos_de_atributo",
+  "por_prestigio": [2, 2, 2, 3, 3, 3, 4, 6, 6, 6],
+  "atributo": "livre"
+}

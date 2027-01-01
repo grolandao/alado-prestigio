@@ -1,0 +1,8 @@
+// Título do alado-identidade para quem chega ao prestígio 10. "titulo" é o nome de um arquivo de AladoIdentidade/titulos/.
+{
+  "ativo": true,
+  "tipo": "titulo",
+  "nome": "Lenda",
+  "titulo": "lenda",
+  "do_prestigio": 10
+}

@@ -1,0 +1,66 @@
+// AladoPrestigio: voltar ao nível 1 em troca de bônus que ficam. De fábrica nada está ligado: instalar não muda nada para ninguém.
+// Ponha "ativo": true na parte que você quer, ligue os arquivos da pasta bonus/ e digite !prestigiorecarregar no jogo.
+// Tudo o que cada chave aceita está em docs/configuracao.md.
+{
+  "ativo": true,
+  "enviar": true,
+  "gravar": true,
+
+  // Fazer prestígio pelo !prestigio subir
+  "fazer": {
+    "ativo": false,
+    "nivel": 0,            // 0 = o último nível do jogo
+    "volta_ao_nivel": 1,
+    "maximo": 10,          // 0 = sem fim
+    "espera": "0s",        // entre um prestígio e o próximo
+    "custo": [],           // [{ "item": "AncientParts2", "quantidade": 10 }]
+    "confirmar": { "ativo": true, "tempo": "1min", "digitos": 4 },
+    "nao_pode": { "em_combate": true, "montado": false, "nas_zonas": [] },
+    "so_nas_zonas": [],
+    // Itens, Pals, tecnologias liberadas e pontos de captura ficam sempre
+    "ao_fazer": {
+      "pontos_de_atributo": "os_do_nivel",
+      "pontos_de_tecnologia": "os_do_nivel",
+      "pontos_ganhos_por_fora": "ficam",
+      "recolher_pal": false
+    }
+  },
+
+  // Os pontos de prestígio: quantos o jogador ganha está em bonus/pontos.json
+  "pontos": {
+    "ativo": false,
+    "atributos": {
+      "vida": { "ativo": true, "vale": 1, "maximo": 0 },
+      "stamina": { "ativo": true, "vale": 1, "maximo": 0 },
+      "ataque": { "ativo": true, "vale": 1, "maximo": 0 },
+      "trabalho": { "ativo": true, "vale": 1, "maximo": 0 },
+      "peso": { "ativo": true, "vale": 1, "maximo": 0 },
+      "defesa": { "ativo": true, "porcento": 1, "maximo": 0 }
+    },
+    "limite_do_jogo": 0,   // 0 = não mexe no limite de pontos por atributo, que é do jogo
+    "jogador_pode_refazer": false,
+    "completar_normais": false
+  },
+
+  // Até onde a soma dos bônus chega, em %
+  "limites": { "mais_dano": 100, "menos_dano_recebido": 50 },
+
+  // Quanto do XP o jogador ganha: o primeiro número é de quem não tem prestígio. Precisa do alado-progresso
+  "xp": { "ativo": false, "porcento": [100, 90, 80, 70, 60, 50] },
+
+  "ranking": { "ativo": false, "quantos": 10 },
+
+  "avisos": { "ativo": true, "ao_entrar": true, "para_todos": "nao" },
+
+  // O nome de cada comando, sem o !. "" = não criar
+  "comandos": {
+    "prestigio": "prestigio",
+    "pontos": "meuspontos",
+    "ranking": "prestigioranking",
+    "admin": "prestigioadmin",
+    "recarregar": "prestigiorecarregar"
+  },
+
+  // Para trocar uma mensagem: "feito": "Prestígio {prestigio}!". Os nomes e os campos estão em docs/configuracao.md
+  "textos": {}
+}
